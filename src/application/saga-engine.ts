@@ -121,7 +121,7 @@ export class SagaEngine {
     let fallbackUsed = false;
     let accumulatedLatencyMs = 0;
     const injectedFaults: string[] = [];
-    let lastDeterministicKey = "";
+    let lastDeterministicKey: string;
 
     this.sagaRepository.startSaga(
       sagaId,
